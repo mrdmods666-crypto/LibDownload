@@ -1,0 +1,34 @@
+{
+  "dex_hashes": [
+    "A1B2C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1V2W3X4Y5Z6A1B2C3D4E5F6",
+    "1234567890ABCDEF1234567890ABCDEF1234567890ABCDEF1234567890ABCDEF"
+  ],
+  "library": {
+    "titlepageone": "ALECTO CHEAT",
+    "titlepagetwo": "ABOUT US",
+    "pagetwotext": [
+      "We sell various cool game sources with examples like this mods",
+      "contact the owner below if you want to buy source code for",
+      "PUBGM, MLBB, CODM, BLOOD STRIKE and many more"
+    ],
+    "telegram": "https://t.me/darwinowner",
+    "otherurl": "https://t.me/dalwinofficial",
+    "version": "PUBG Mobile 4.2 - 64 bit",
+    "buttonone": "JOIN TELEGRAM",
+    "buttontwo": "CONTACT OWNER",
+    "buttonthree": "UPDATE NOW",
+    "buttonfor": "SKIP",
+    "changelog": [
+      "Lobby skin has been updated, please do update!",
+      "You can skip the update after doing the update once",
+      "Fixed crash skin in match",
+      "Updated skin component"
+    ]
+  },
+  "maintenance": {
+    "title": "MAINTENANCE 🫤",
+    "mode": false,
+    "message": "Please be patient for the next update information\nWait for updated information on the channel below.",
+    "estimated": "Estimated repair is 2 days, please be patient."
+  }
+}
