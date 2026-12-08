@@ -5,14 +5,14 @@
   "libraries": [
     {
       "id": "alecto",
-      "name": "ALECTO CHEAT",
-      "version": "PUBG Mobile 4.2 - 64 bit",
+      "name": "ALECTO UNITY UNIVERSAL",
+      "version": "1.2",
       "url": "https://github.com/mrdmods666-crypto/LibDownload/raw/main/libAlecto.so",
       "filename": "libAlecto.so",
       "changelog": [
-        "Lobby skin has been updated",
-        "Fixed crash skin in match",
-        "Updated skin component"
+        "Universal Unity Tools",
+        "The Real Mod Maker",
+        "Added Universal, Teleport, Transform, Camera Etc"
       ],
       "telegram": "https://t.me/darwinowner",
       "otherurl": "https://t.me/dalwinofficial",
