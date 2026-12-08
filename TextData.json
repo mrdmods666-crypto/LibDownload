@@ -21,23 +21,6 @@
         "contact the owner below if you want to buy source code for",
         "PUBGM, MLBB, CODM, BLOOD STRIKE and many more"
       ]
-    },
-    {
-      "id": "ares",
-      "name": "ARES CHEAT",
-      "version": "PUBG Mobile 4.2 - 32 bit",
-      "url": "https://github.com/mrdmods666-crypto/LibDownload/raw/main/libAres.so",
-      "filename": "libAres.so",
-      "changelog": [
-        "Initial release for 32-bit",
-        "Support emulator"
-      ],
-      "telegram": "https://t.me/darwinowner",
-      "otherurl": "https://t.me/dalwinofficial",
-      "pagetwotext": [
-        "Contact owner for 32-bit source code",
-        "cheap and fast response"
-      ]
     }
   ],
   "maintenance": {
