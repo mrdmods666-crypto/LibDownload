@@ -40,6 +40,19 @@
             ],
             "telegram": "https://t.me/darwinowner",
             "otherurl": "https://t.me/dalwinofficial"
+        },
+        {
+            "id": "kontoltest",
+            "name": "NATIVE TEST",
+            "version": "1.0",
+            "url": "https://github.com/mrdmods666-crypto/LibDownload/raw/main/libkontoltest.so",
+            "filename": "libkontoltest.so",
+            "changelog": [
+                "fuck you",
+                
+            ],
+            "telegram": "https://t.me/darwinowner",
+            "otherurl": "https://t.me/dalwinofficial"
         }
     ],
     "maintenance": {
