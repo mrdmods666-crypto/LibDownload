@@ -70,6 +70,21 @@
             ],
             "telegram": "https://t.me/darwinowner",
             "otherurl": "https://t.me/dalwinofficial"
+        },
+        {
+            "id": "negro2",
+            "name": "NECRO V2 MLBB",
+            "version": "1.0",
+            "url": "https://github.com/mrdmods666-crypto/LibDownload/raw/main/libnegro2.so",
+            "filename": "libnegro2.so",
+            "changelog": [
+                "Key: @ALECTOGAMES",
+                "Esp, Skin, Etc...",
+                "if the key expired buy from owner"
+                
+            ],
+            "telegram": "https://t.me/darwinowner",
+            "otherurl": "https://t.me/dalwinofficial"
         }
     ],
     "maintenance": {
