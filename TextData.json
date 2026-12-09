@@ -1,32 +1,51 @@
 {
-  "dex_hashes": [
-    
-  ],
-  "libraries": [
-    {
-      "id": "alecto",
-      "name": "ALECTO UNITY UNIVERSAL",
-      "version": "1.2",
-      "url": "https://github.com/mrdmods666-crypto/LibDownload/raw/main/libAlecto.so",
-      "filename": "libAlecto.so",
-      "changelog": [
-        "Universal Unity Tools",
-        "The Real Mod Maker",
-        "Added Universal, Teleport, Transform, Camera Etc"
-      ],
-      "telegram": "https://t.me/darwinowner",
-      "otherurl": "https://t.me/dalwinofficial",
-      "pagetwotext": [
-        "We sell various cool game sources with examples like this mods",
-        "contact the owner below if you want to buy source code for",
-        "PUBGM, MLBB, CODM, BLOOD STRIKE and many more"
-      ]
+    "dex_hashes": ["9D9E70C8EE0E7056CF937C2BD729E4DFF212DD126BE5BDA27E969BD6B4D3727E"],
+    "libraries": [
+        {
+            "id": "alecto",
+            "name": "ALECTO UNITY UNIVERSAL",
+            "version": "1.2",
+            "url": "https://github.com/mrdmods666-crypto/LibDownload/raw/main/libAlecto.so",
+            "filename": "libAlecto.so",
+            "changelog": [
+                "Universal Unity Tools",
+                "The Real Mod Maker",
+                "Added Universal, Teleport, Transform, Camera Etc"
+            ],
+            "telegram": "https://t.me/darwinowner",
+            "otherurl": "https://t.me/dalwinofficial"
+        },
+        {
+            "id": "alectomlbb",
+            "name": "ALECTO MLBB",
+            "version": "1.0",
+            "url": "https://github.com/mrdmods666-crypto/LibDownload/raw/main/libAlectoMlbb.so",
+            "filename": "libAlectoMlbb.so",
+            "changelog": [
+                "Esp Enemy, Monster",
+                "Droneview, Unlockskin, Room Info",
+            ],
+            "telegram": "https://t.me/darwinowner",
+            "otherurl": "https://t.me/dalwinofficial"
+        },
+        {
+            "id": "toolmlbb",
+            "name": "IL2CPP TOOLS MLBB",
+            "version": "1.8",
+            "url": "https://github.com/mrdmods666-crypto/LibDownload/raw/main/libToolMlbb.so",
+            "filename": "libToolMlbb.so",
+            "changelog": [
+                "Lib Logic Unity Tools",
+                "MLBB IL2CPP TOOLS & DUMPER"
+            ],
+            "telegram": "https://t.me/darwinowner",
+            "otherurl": "https://t.me/dalwinofficial"
+        }
+    ],
+    "maintenance": {
+        "mode": false,
+        "title": "MAINTENANCE",
+        "message": "Server sedang dalam perbaikan.",
+        "estimated": "Estimasi 2 jam"
     }
-  ],
-  "maintenance": {
-    "mode": false,
-    "title": "MAINTENANCE",
-    "message": "Server sedang dalam perbaikan.",
-    "estimated": "Estimasi 2 jam"
-  }
 }
