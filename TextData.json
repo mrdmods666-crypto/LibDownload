@@ -99,6 +99,21 @@
             ],
             "telegram": "https://t.me/darwinowner",
             "otherurl": "https://t.me/dalwinofficial"
+        },
+        {
+            "id": "atticlontol",
+            "name": "ATTIC MLBB",
+            "version": "1.0",
+            "url": "https://github.com/mrdmods666-crypto/LibDownload/raw/main/libAtticKontol.so",
+            "filename": "libAtticKontol.so",
+            "changelog": [
+                "Key: @ALECTOGAMES",
+                "Esp, Skin, Etc...",
+                "if the key expired buy from owner"
+                
+            ],
+            "telegram": "https://t.me/darwinowner",
+            "otherurl": "https://t.me/dalwinofficial"
         }
     ],
     "maintenance": {
