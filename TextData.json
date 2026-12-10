@@ -85,6 +85,20 @@
             ],
             "telegram": "https://t.me/darwinowner",
             "otherurl": "https://t.me/dalwinofficial"
+        },
+        {
+            "id": "urllogger",
+            "name": "CANARY NATIVE",
+            "version": "1.0",
+            "url": "https://github.com/mrdmods666-crypto/LibDownload/raw/main/libUrlLogger.so",
+            "filename": "libUrlLogger.so",
+            "changelog": [
+            
+                "Track request / response all url, canary native"
+                
+            ],
+            "telegram": "https://t.me/darwinowner",
+            "otherurl": "https://t.me/dalwinofficial"
         }
     ],
     "maintenance": {
